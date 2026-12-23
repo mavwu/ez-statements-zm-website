@@ -168,3 +168,12 @@ footer {
         max-height: 180px;
     }
 }
+
+/* Policy pages retain the existing palette with compact reading typography. */
+.policy-page header { padding: 28px 20px; }
+.policy-page header h1 { font-size: 1.8rem; }
+.policy-page .page-wrapper { max-width: 760px; padding-top: 28px; }
+.policy-page section { margin-bottom: 24px; }
+.policy-page section h2 { display: block; border: 0; padding: 0; margin-bottom: 6px; font-size: 1.2rem; }
+.policy-page section a, footer a { color: #2d6a4f; }
+footer a:focus-visible, .policy-page a:focus-visible { outline: 2px solid #2d6a4f; outline-offset: 3px; }
